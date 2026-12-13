@@ -1,2 +1,18 @@
 node_modules/
+
+# Environment and local secrets
 .env
+.env.*
+!.env.example
+client/.env
+client/.env.*
+!client/.env.example
+
+# Build and coverage output
+client/dist/
+coverage/
+*.log
+
+# Editor and operating system files
+.DS_Store
+.vscode/
